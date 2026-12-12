@@ -10,7 +10,7 @@
 
 ## 🌟 Key Features
 - **Synthetic training data:** 20,000 generated URLs, balanced (10k safe, 10k malicious).
-- **Brand list:** typosquatting checks against **60 brand names** (13 global, 47 Saudi), including local banks (Alinma, AlRajhi, SNB), government portals (Absher, Nafath), and logistics companies (Aramex, SMSA).
+- **Brand list:** typosquatting checks against **60 brand names** (about two thirds Saudi), including local banks (Alinma, AlRajhi, SNB), government portals (Absher, Nafath), and logistics companies (Aramex, SMSA).
 - **Fuzzy matching:** uses Python's `difflib.SequenceMatcher` to flag domains that are very similar to a known brand name (similarity above 0.80).
 - **Layered checks:** a whitelist of well-known domains, heuristic rules (entropy, sensitive keywords), and the model's prediction.
 
