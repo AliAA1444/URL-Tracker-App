@@ -1,4 +1,4 @@
-# 🛡️ URL TRACKER (Enterprise Beta V2.0)
+# 🛡️ URL TRACKER (Beta)
 
 ### 🚀 Live Demo | تجربة الموقع
 **[Click here to try the App](https://ali-url-tracker.streamlit.app/)**
@@ -6,13 +6,13 @@
 ---
 
 ## 📌 Overview
-This is the production repository for **URL TRACKER**, an advanced Hybrid AI-Powered Phishing Detection System. This version is specifically calibrated for the **Saudi Arabian market**, utilizing a robust Machine Learning model trained on **20,000 balanced samples** to identify sophisticated local and global phishing threats.
+**URL TRACKER** is a phishing URL checker that combines a machine learning model with rule-based checks. It is tuned for **Saudi brands and services**. The model is a Random Forest trained at startup on **20,000 synthetic, balanced samples**.
 
 ## 🌟 Key Features
-- **Massive Synthetic Dataset:** Trained on a balanced dataset of 20,000 samples (10k safe vs 10k malicious) to ensure high stability and reliable risk scoring.
-- **Saudi Intelligence Layer:** Enhanced typosquatting detection for over **60+ major Saudi brands**, including local banks (Alinma, AlRajhi, SNB), government portals (Absher, Nafath), and logistics companies (Aramex, SMSA).
-- **Fuzzy Matching Logic:** Employs advanced `SequenceMatcher` to detect subtle impersonation attempts and brand abuse with high confidence thresholds.
-- **Multi-Layered Defense:** Integrates a trusted whitelist for global tech giants with heuristic-based rules and AI pattern recognition.
+- **Synthetic training data:** 20,000 generated URLs, balanced (10k safe, 10k malicious).
+- **Brand list:** typosquatting checks against **60 brand names** (13 global, 47 Saudi), including local banks (Alinma, AlRajhi, SNB), government portals (Absher, Nafath), and logistics companies (Aramex, SMSA).
+- **Fuzzy matching:** uses Python's `difflib.SequenceMatcher` to flag domains that are very similar to a known brand name (similarity above 0.80).
+- **Layered checks:** a whitelist of well-known domains, heuristic rules (entropy, sensitive keywords), and the model's prediction.
 
 ## 🛠️ Tech Stack
 - **Language:** Python
